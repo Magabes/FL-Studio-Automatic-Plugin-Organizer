@@ -1,3 +1,6 @@
+**CURRENTLY NOT WORKING** | To be adapted to Windows 11, and different Windows 11 environments. 
+---
+
 To download, simply download from the files above. There is no need for a zipped release file.
 
 This script is a tool to organize **FL Studio** plugins by vendor name (Eventide, Roland, Korg, Arturia, etc.) It copies the plugin files from the default installation folder to a user-defined folder (or one I made that is easily accessible), creating subfolders for each company/distributor.
